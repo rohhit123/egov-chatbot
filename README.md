@@ -1,64 +1,57 @@
-# AI-Powered E-Government Chatbot Portal
-**ITS320 Capstone Project — Group B**
+# GovAssist AI — E-Government Chatbot
 
-## Overview
-A Flask-based AI chatbot portal for Australian e-government services. Citizens can get instant answers about tax, passports, Medicare, Centrelink, licences, and more — 24/7.
+An academic web application designed to improve accessibility to Australian government information through conversational technology.
+
+## Project Overview
+
+GovAssist AI was developed as part of the ITS320 Bachelor of Information Technology capstone project at the National Academy of Professional Studies (NAPS), Sydney.
+
+The project explores how conversational applications can support users in navigating government information and services.
+
+## Key Features
+
+- Conversational chatbot interface
+- User registration and authentication
+- Government service information
+- Service request submission and tracking
+- User feedback system
+- Administrative dashboard
+
+## Technology Stack
+
+- Backend: Python, Flask
+- Frontend: HTML, CSS, JavaScript
+- Database: SQLAlchemy
+- Authentication: Flask-Login
+- Version Control: Git and GitHub
+
+## Installation
+
+1. Clone the repository.
+2. Create a Python virtual environment.
+3. Install the dependencies using:
+
+   pip install -r requirements.txt
+
+4. Configure the required environment variables.
+5. Start the application using:
+
+   python app.py
 
 ## Team Members
+
 - Rohit Dahal
 - Niranjan Thapa
 - Jeevan Ghimire
 - Yuvraj Sharma
 - Rishab Sapkota
 
-## Features
-- 🤖 AI Chatbot with NLP intent matching
-- 👤 Citizen registration & login
-- 📋 Service request submission & tracking
-- ⭐ Feedback system
-- 🔧 Admin dashboard for managing requests
-- 🔒 Secure password hashing
+## Academic Context
 
-## Setup & Run
+- Institution: National Academy of Professional Studies
+- Course: Bachelor of Information Technology
+- Unit: ITS320 Capstone Project
 
-### Requirements
-- Python 3.9+
+## Disclaimer
 
-### Installation
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
-### Access
-- App runs at: http://localhost:5000
-- Admin login: admin@egov.gov.au / admin123
-
-## Project Structure
-```
-egov_chatbot/
-├── app.py              # Main Flask application + chatbot logic
-├── requirements.txt    # Python dependencies
-├── start.sh            # Quick start script
-├── templates/          # HTML templates
-│   ├── base.html
-│   ├── index.html
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   ├── chatbot.html
-│   ├── services.html
-│   ├── feedback.html
-│   └── admin.html
-├── static/
-│   ├── css/style.css   # Stylesheet
-│   └── js/main.js      # JavaScript
-└── instance/           # SQLite database (auto-created)
-```
-
-## Technologies Used
-- **Backend**: Python, Flask, Flask-Login, Flask-SQLAlchemy
-- **Database**: SQLite
-- **Frontend**: HTML5, CSS3, JavaScript
-- **NLP**: Keyword-based intent classification
-- **Security**: Werkzeug PBKDF2 password hashing
+This project is an academic prototype. It is not an official Australian government service and does not provide authoritative government advice.
